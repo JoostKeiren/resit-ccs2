@@ -1,0 +1,48 @@
+{
+  "lyrics": {
+    "train": {
+      "n": 19860,
+      "high": 10918,
+      "low": 8942,
+      "high_pct": 54.97,
+      "low_pct": 45.03
+    },
+    "val": {
+      "n": 4256,
+      "high": 2340,
+      "low": 1916,
+      "high_pct": 54.98,
+      "low_pct": 45.02
+    },
+    "test": {
+      "n": 4256,
+      "high": 2339,
+      "low": 1917,
+      "high_pct": 54.96,
+      "low_pct": 45.04
+    }
+  },
+  "audio": {
+    "train": {
+      "n": 19860,
+      "high": 10918,
+      "low": 8942,
+      "high_pct": 54.97,
+      "low_pct": 45.03
+    },
+    "val": {
+      "n": 4256,
+      "high": 2340,
+      "low": 1916,
+      "high_pct": 54.98,
+      "low_pct": 45.02
+    },
+    "test": {
+      "n": 4256,
+      "high": 2339,
+      "low": 1917,
+      "high_pct": 54.96,
+      "low_pct": 45.04
+    }
+  }
+}
